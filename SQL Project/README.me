@@ -1,0 +1,118 @@
+📊 SQL Sales Analysis Project
+
+This project showcases SQL-based data analysis on a retail sales dataset, followed by visualization and business insights. The goal was to run SQL queries on sales data, export results to Excel, create charts, and generate clear business conclusions.
+
+🔍 Project Overview
+
+The dataset contains retail transactions including:
+
+Product details
+
+Customer countries
+
+Order dates
+
+Sales amounts
+
+Quantities
+
+The purpose of this project was to analyze:
+
+Revenue trends
+
+Best-performing products
+
+Country-wise performance
+
+Customer spending behavior
+
+Seasonal patterns
+
+All SQL query outputs were exported to Excel and visualized.
+
+🛠 Tools Used
+
+SQL (SQLite / MySQL)
+
+Excel (for cleaning + charts)
+
+Power BI (optional visuals)
+
+PDF Charts exported for insights
+
+📂 Project Files
+
+/SQL Queries/ – All SQL scripts used in the analysis
+
+/Excel Outputs/ – Excel sheets for each query
+
+/Visuals PDF/ – Charts exported as PDF
+
+README.md – Documentation
+
+Insights.txt – Business insights from the analysis
+
+📈 Key SQL Analyses
+✔️ 1. Total Sales & Average Order Value
+
+Calculated:
+
+Total revenue
+
+Average order value (AOV)
+
+✔️ 2. Annual Sales Trend
+
+Revenue performance across 2009, 2010, 2011.
+
+✔️ 3. Monthly Sales Trend
+
+Month-by-month revenue patterns and seasonality.
+
+✔️ 4. Top 5 Products by Sales
+
+Identifying high-performing items.
+
+✔️ 5. Top 10 Countries by Sales
+
+Most profitable regions globally.
+
+🧠 Business Insights Summary
+
+Here’s a snapshot (full insights available in the PDF/insights file):
+
+Total sales exceed $19.28M
+
+AOV is $18.07 → volume-driven business
+
+Year-over-year sales growth
+
+Highest performance in 2011
+
+Clear monthly seasonality
+
+UK is the largest market
+
+Europe accounts for most revenue
+
+“Regency Cakestand 3 Tier” is the top-selling product
+
+Revenue heavily concentrated in top 5 products and top 10 countries
+
+Strong international market presence
+
+📝 Sample SQL Query
+SELECT 
+    Country, 
+    SUM(Quantity * UnitPrice) AS TotalSales
+FROM Sales
+GROUP BY Country
+ORDER BY TotalSales DESC
+LIMIT 10;
+
+👤 Author
+
+Sheraz Khan
+Business Analyst & Data Enthusiast
+📩 Email: sherazkhan.data@gmail.com
+Feel free to reach out for collaboration!
